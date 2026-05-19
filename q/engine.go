@@ -3,7 +3,7 @@ package q
 import (
 	"fmt"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 // Engine is the compiled query. It is able to evaluate the entire query.

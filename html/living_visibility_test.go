@@ -3,7 +3,7 @@ package html_test
 import (
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39/html"
+	"github.com/jdtangney/gedcom/html"
 	"github.com/elliotchance/tf"
 	"github.com/stretchr/testify/assert"
 )

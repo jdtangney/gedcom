@@ -5,7 +5,7 @@ import (
 	"io"
 	"unicode"
 
-	"github.com/elliotchance/gedcom/v39/html/core"
+	"github.com/jdtangney/gedcom/html/core"
 )
 
 type SurnameLink struct {

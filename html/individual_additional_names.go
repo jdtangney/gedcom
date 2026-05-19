@@ -3,8 +3,8 @@ package html
 import (
 	"io"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html/core"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html/core"
 )
 
 // IndividualAdditionalNames is shown on the individual page. It shows all of

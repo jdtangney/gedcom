@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39/q"
+	"github.com/jdtangney/gedcom/q"
 	"github.com/elliotchance/tf"
 )
 

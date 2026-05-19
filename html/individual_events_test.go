@@ -4,8 +4,8 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html"
 	"github.com/stretchr/testify/require"
 )
 

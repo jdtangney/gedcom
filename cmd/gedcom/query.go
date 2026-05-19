@@ -14,9 +14,9 @@ import (
 	"flag"
 	"os"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/q"
-	"github.com/elliotchance/gedcom/v39/util"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/q"
+	"github.com/jdtangney/gedcom/util"
 )
 
 func runQueryCommand() {

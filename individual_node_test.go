@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 	"github.com/elliotchance/tf"
 	"github.com/stretchr/testify/assert"
 )

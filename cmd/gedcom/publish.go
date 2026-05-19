@@ -16,10 +16,10 @@ import (
 	"log"
 	"os"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html"
-	"github.com/elliotchance/gedcom/v39/html/core"
-	"github.com/elliotchance/gedcom/v39/util"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html"
+	"github.com/jdtangney/gedcom/html/core"
+	"github.com/jdtangney/gedcom/util"
 )
 
 func runPublishCommand() {

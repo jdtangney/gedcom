@@ -4,7 +4,7 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 // MergeDocumentsAndIndividualsExpr is a function. See Evaluate.

@@ -4,7 +4,7 @@ import (
 	"io"
 	"time"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 type Age struct {

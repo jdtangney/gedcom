@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/elliotchance/gedcom/v39/util"
+	"github.com/jdtangney/gedcom/util"
 )
 
 // DefaultMinimumSimilarity is a sensible value to provide to the

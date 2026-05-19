@@ -5,8 +5,8 @@ import (
 	"io"
 	"sort"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html/core"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html/core"
 )
 
 // IndividualListPage is the page that lists of all the individuals.

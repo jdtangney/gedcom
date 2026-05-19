@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/q"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/q"
 	"github.com/stretchr/testify/assert"
 )
 

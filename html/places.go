@@ -3,7 +3,7 @@ package html
 import (
 	"strings"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 type place struct {

@@ -9,7 +9,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 type CSVFormatter struct {

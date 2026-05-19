@@ -28,7 +28,7 @@ import (
 	"os"
 	"runtime/pprof"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 type TuneFlags struct {

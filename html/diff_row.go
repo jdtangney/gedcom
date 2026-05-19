@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html/core"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html/core"
 )
 
 type DiffRow struct {

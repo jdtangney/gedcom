@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 )
 
 var alnumOrDashRegexp = regexp.MustCompile("[^a-z_0-9-]+")

@@ -29,5 +29,5 @@ jobs:
           - gedcom-macos.zip
           - gedcom-windows.zip
         on:
-          repo: elliotchance/gedcom
+          repo: jdtangney/gedcom
           all_branches: true

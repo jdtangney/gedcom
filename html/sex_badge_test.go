@@ -3,8 +3,8 @@ package html_test
 import (
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39"
-	"github.com/elliotchance/gedcom/v39/html"
+	"github.com/jdtangney/gedcom"
+	"github.com/jdtangney/gedcom/html"
 )
 
 func TestSexBadge_WriteHTMLTo(t *testing.T) {

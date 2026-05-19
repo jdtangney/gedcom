@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/elliotchance/gedcom/v39"
+	"github.com/jdtangney/gedcom"
 	"github.com/stretchr/testify/assert"
 )
 

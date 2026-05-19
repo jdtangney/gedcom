@@ -30,6 +30,6 @@ func (w *ChildBornBeforeParentWarning) String() string {
 		relationship = "mother"
 	}
 
-	return fmt.Sprintf("The child %s was born before %s %s %s.",
+	return fmt.Sprintf("%s was born before %s %s %s.",
 		w.Child, w.Child.Individual().Sex().OwnershipWord(), relationship, w.Parent)
 }

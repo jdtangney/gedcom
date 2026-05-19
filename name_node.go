@@ -125,10 +125,10 @@ func (node *NameNode) Title() string {
 	return ""
 }
 
-// String returns all name components in the format that would be written like
-// "Grand Duke Bob Smith Esq.". It specifically uses NameFormatWritten.
+// String returns all name components in a format that makes it easy to make
+// side-by-side comparisons. It specifically uses NameFormatIndex.
 func (node *NameNode) String() string {
-	return node.Format(NameFormatWritten)
+	return node.Format(NameFormatIndex)
 }
 
 func (node *NameNode) Type() NameType {

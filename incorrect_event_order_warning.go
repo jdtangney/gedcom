@@ -28,8 +28,8 @@ func (w *IncorrectEventOrderWarning) Name() string {
 }
 
 func (w *IncorrectEventOrderWarning) String() string {
-	return fmt.Sprintf(`The %s (%s) was before the %s (%s) of %s.`,
-		strings.ToLower(w.FirstEvent.Tag().String()), w.FirstDateRange,
+	return fmt.Sprintf(`%s: %s (%s) was before the %s (%s).`,
+		w.Context().Individual, strings.ToLower(w.FirstEvent.Tag().String()), w.FirstDateRange,
 		strings.ToLower(w.SecondEvent.Tag().String()), w.SecondDateRange,
-		w.Context().Individual)
+		)
 }

@@ -23,6 +23,6 @@ func (w *SiblingsBornTooCloseWarning) String() string {
 	birth2, _ := w.Sibling2.Individual().Birth()
 	min, _, _ := birth1.Sub(birth2)
 
-	return fmt.Sprintf("The siblings %s and %s were born within %s of each other.",
+	return fmt.Sprintf("%s and %s are siblings born within %s of each other.",
 		w.Sibling1, w.Sibling2, Duration(min).String())
 }

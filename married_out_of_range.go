@@ -34,6 +34,6 @@ func (w *MarriedOutOfRangeWarning) String() string {
 		partnerName = "wife"
 	}
 
-	return fmt.Sprintf("The %s %s married too %s at %.0f years old.",
-		partnerName, w.Spouse.String(), w.Boundary, w.YearsOldAtMarriage)
+	return fmt.Sprintf("%s, %s, married too %s at %.0f years old.",
+		w.Spouse.String(), partnerName, w.Boundary, w.YearsOldAtMarriage)
 }

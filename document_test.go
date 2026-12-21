@@ -238,7 +238,7 @@ var documentWarningTests = map[string]struct {
 				AddChild(p2)
 		},
 		[]string{
-			"The child Elliot Chance (b. 3 Apr 1961) was born before their mother Jenny Chance (b. 16 May 1989).",
+			"Chance, Elliot (b. 3 Apr 1961) was born before their mother Chance, Jenny (b. 16 May 1989).",
 		},
 	},
 	"UnparsableDate": {
@@ -265,7 +265,7 @@ var documentWarningTests = map[string]struct {
 				AddDeathDate("16 May 1979")
 		},
 		[]string{
-			"The death (16 May 1979) was before the birth (16 May 1989) of Jenny Chance (b. 16 May 1989, d. 16 May 1979).",
+			"Chance, Jenny (b. 16 May 1989, d. 16 May 1979): death (16 May 1979) was before the birth (16 May 1989).",
 		},
 	},
 }

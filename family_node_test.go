@@ -301,7 +301,7 @@ var familyWarningTests = map[string]struct {
 				AddChild(p2)
 		},
 		[]string{
-			"The child Elliot Chance (b. 3 Apr 1961) was born before their father John Chance (b. 16 May 1989).",
+			"Chance, Elliot (b. 3 Apr 1961) was born before their father Chance, John (b. 16 May 1989).",
 		},
 	},
 	"ChildBornBeforeMother": {
@@ -318,7 +318,7 @@ var familyWarningTests = map[string]struct {
 				AddChild(p2)
 		},
 		[]string{
-			"The child Elliot Chance (b. 3 Apr 1961) was born before their mother Jenny Chance (b. 16 May 1989).",
+			"Chance, Elliot (b. 3 Apr 1961) was born before their mother Chance, Jenny (b. 16 May 1989).",
 		},
 	},
 	"MaleChildBornBeforeFather": {
@@ -336,7 +336,7 @@ var familyWarningTests = map[string]struct {
 				AddChild(p2)
 		},
 		[]string{
-			"The child Elliot Chance (b. 3 Apr 1961) was born before his father John Chance (b. 16 May 1989).",
+			"Chance, Elliot (b. 3 Apr 1961) was born before his father Chance, John (b. 16 May 1989).",
 		},
 	},
 	"FemaleChildBornBeforeFather": {
@@ -354,7 +354,7 @@ var familyWarningTests = map[string]struct {
 				AddChild(p2)
 		},
 		[]string{
-			"The child Sarah Chance (b. 3 Apr 1961) was born before her father John Chance (b. 16 May 1989).",
+			"Chance, Sarah (b. 3 Apr 1961) was born before her father Chance, John (b. 16 May 1989).",
 		},
 	},
 	"SiblingsBornFarAwayFromEachOther": {
@@ -390,7 +390,7 @@ var familyWarningTests = map[string]struct {
 			f1.AddChild(p2)
 		},
 		[]string{
-			"The siblings John Chance (b. 16 May 1989) and Sarah Chance (b. 3 Apr 1989) were born within one month and 13 days of each other.",
+			"Chance, John (b. 16 May 1989) and Chance, Sarah (b. 3 Apr 1989) are siblings born within one month and 13 days of each other.",
 		},
 	},
 	"HusbandMarriedTooOld": {
@@ -409,7 +409,7 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1995")))
 		},
 		[]string{
-			"The husband John Chance (b. 16 May 1889) married too old at 107 years old.",
+			"Chance, John (b. 16 May 1889), husband, married too old at 107 years old.",
 		},
 	},
 	"WifeMarriedTooOld": {
@@ -428,7 +428,7 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1995")))
 		},
 		[]string{
-			"The wife Sarah Chance (b. 3 Apr 1889) married too old at 107 years old.",
+			"Chance, Sarah (b. 3 Apr 1889), wife, married too old at 107 years old.",
 		},
 	},
 	"HusbandAndWifeMarriedTooOld": {
@@ -447,8 +447,8 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1995")))
 		},
 		[]string{
-			"The husband John Chance (b. 16 May 1891) married too old at 105 years old.",
-			"The wife Sarah Chance (b. 3 Apr 1889) married too old at 107 years old.",
+			"Chance, John (b. 16 May 1891), husband, married too old at 105 years old.",
+			"Chance, Sarah (b. 3 Apr 1889), wife, married too old at 107 years old.",
 		},
 	},
 	"HusbandMarriedTooYoung": {
@@ -467,7 +467,7 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1999")))
 		},
 		[]string{
-			"The husband John Chance (b. 16 May 1989) married too young at 11 years old.",
+			"Chance, John (b. 16 May 1989), husband, married too young at 11 years old.",
 		},
 	},
 	"WifeMarriedTooYoung": {
@@ -486,7 +486,7 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1995")))
 		},
 		[]string{
-			"The wife Sarah Chance (b. 3 Apr 1989) married too young at 7 years old.",
+			"Chance, Sarah (b. 3 Apr 1989), wife, married too young at 7 years old.",
 		},
 	},
 	"HusbandAndWifeMarriedAtWrongAge": {
@@ -505,8 +505,8 @@ var familyWarningTests = map[string]struct {
 				gedcom.NewDateNode("1995")))
 		},
 		[]string{
-			"The husband John Chance (b. 16 May 1891) married too old at 105 years old.",
-			"The wife Sarah Chance (b. 3 Apr 1989) married too young at 7 years old.",
+			"Chance, John (b. 16 May 1891), husband, married too old at 105 years old.",
+			"Chance, Sarah (b. 3 Apr 1989), wife, married too young at 7 years old.",
 		},
 	},
 	"NoMarriageDate": {
@@ -538,7 +538,7 @@ var familyWarningTests = map[string]struct {
 			doc.AddFamilyWithHusbandAndWife("F1", p2, p1)
 		},
 		[]string{
-			"Sarah Chance (Female) is the husband and John Chance (Male) is the wife.",
+			"Chance, Sarah (Female) is the husband and Chance, John (Male) is the wife.",
 		},
 	},
 	"ParentsSwapped": {
@@ -558,7 +558,7 @@ var familyWarningTests = map[string]struct {
 			f1.AddChild(c1)
 		},
 		[]string{
-			"Sarah Chance (Female) is the father and John Chance (Male) is the mother.",
+			"Chance, Sarah (Female) is the father and Chance, John (Male) is the mother.",
 		},
 	},
 	"SiblingsBornInTheSameYear": {

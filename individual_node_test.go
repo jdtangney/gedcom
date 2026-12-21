@@ -1657,37 +1657,37 @@ func TestIndividualNode_String(t *testing.T) {
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Elliot /Chance/"),
-	)).Returns("Elliot Chance")
+	)).Returns("Chance, Elliot")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Elliot /Chance/"),
 		gedcom.NewBirthNode(""),
-	)).Returns("Elliot Chance")
+	)).Returns("Chance, Elliot")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Elliot /Chance/"),
 		gedcom.NewBirthNode("",
 			gedcom.NewDateNode("3 Apr 1983"),
 		),
-	)).Returns("Elliot Chance (b. 3 Apr 1983)")
+	)).Returns("Chance, Elliot (b. 3 Apr 1983)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Elliot /Chance/"),
 		gedcom.NewDeathNode(""),
-	)).Returns("Elliot Chance")
+	)).Returns("Chance, Elliot")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Elliot /Chance/"),
 		gedcom.NewDeathNode("",
 			gedcom.NewDateNode("19 Nov 2007"),
 		),
-	)).Returns("Elliot Chance (d. 19 Nov 2007)")
+	)).Returns("Chance, Elliot (d. 19 Nov 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("John /Smith/"),
 		gedcom.NewDeathNode(""),
 		gedcom.NewBirthNode(""),
-	)).Returns("John Smith")
+	)).Returns("Smith, John")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("John /Smith/"),
@@ -1697,14 +1697,14 @@ func TestIndividualNode_String(t *testing.T) {
 		gedcom.NewBirthNode("",
 			gedcom.NewDateNode("7 Aug 1971"),
 		),
-	)).Returns("John Smith (b. 7 Aug 1971, d. 19 Nov 2007)")
+	)).Returns("Smith, John (b. 7 Aug 1971, d. 19 Nov 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
 		gedcom.NewBaptismNode("",
 			gedcom.NewDateNode("14 Jun 2007"),
 		),
-	)).Returns("Jane Doe (bap. 14 Jun 2007)")
+	)).Returns("Doe, Jane (bap. 14 Jun 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
@@ -1714,7 +1714,7 @@ func TestIndividualNode_String(t *testing.T) {
 		gedcom.NewBirthNode("",
 			gedcom.NewDateNode("7 Jun 2007"),
 		),
-	)).Returns("Jane Doe (b. 7 Jun 2007)")
+	)).Returns("Doe, Jane (b. 7 Jun 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
@@ -1724,14 +1724,14 @@ func TestIndividualNode_String(t *testing.T) {
 		gedcom.NewBaptismNode("",
 			gedcom.NewDateNode("14 Jun 2007"),
 		),
-	)).Returns("Jane Doe (b. 7 Jun 2007)")
+	)).Returns("Doe, Jane (b. 7 Jun 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
 		gedcom.NewBurialNode("",
 			gedcom.NewDateNode("14 Jun 2007"),
 		),
-	)).Returns("Jane Doe (bur. 14 Jun 2007)")
+	)).Returns("Doe, Jane (bur. 14 Jun 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
@@ -1741,7 +1741,7 @@ func TestIndividualNode_String(t *testing.T) {
 		gedcom.NewDeathNode("",
 			gedcom.NewDateNode("7 Jun 2007"),
 		),
-	)).Returns("Jane Doe (d. 7 Jun 2007)")
+	)).Returns("Doe, Jane (d. 7 Jun 2007)")
 
 	String(gedcom.NewDocument().AddIndividual("",
 		gedcom.NewNameNode("Jane /Doe/"),
@@ -1751,7 +1751,7 @@ func TestIndividualNode_String(t *testing.T) {
 		gedcom.NewBurialNode("",
 			gedcom.NewDateNode("14 Jun 2007"),
 		),
-	)).Returns("Jane Doe (d. 7 Jun 2007)")
+	)).Returns("Doe, Jane (d. 7 Jun 2007)")
 }
 
 func TestIndividualNode_FamilySearchIDs(t *testing.T) {
@@ -1833,7 +1833,7 @@ var individualWarningTests = map[string]struct {
 			elliot := individual(doc, "P1", "Elliot /Chance/", "", "16 May 1989")
 			elliot.AddBurialDate("1 May 1989")
 		},
-		[]string{"The burial (1 May 1989) was before the death (16 May 1989) of Elliot Chance (d. 16 May 1989)."},
+		[]string{"Chance, Elliot (d. 16 May 1989): burial (1 May 1989) was before the death (16 May 1989)."},
 	},
 	"BirthBeforeBaptism": {
 		func(doc *gedcom.Document) {
@@ -1847,20 +1847,20 @@ var individualWarningTests = map[string]struct {
 			elliot := individual(doc, "P1", "Elliot /Chance/", "16 May 1989", "")
 			elliot.AddBaptismDate("1 May 1989")
 		},
-		[]string{"The baptism (1 May 1989) was before the birth (16 May 1989) of Elliot Chance (b. 16 May 1989)."},
+		[]string{"Chance, Elliot (b. 16 May 1989): baptism (1 May 1989) was before the birth (16 May 1989)."},
 	},
 	"TooOldUnknownSex": {
 		func(doc *gedcom.Document) {
 			individual(doc, "P1", "Elliot /Chance/", "16 May 1889", "2000")
 		},
-		[]string{"Elliot Chance (b. 16 May 1889, d. 2000) was 111 years old at the time of their death."},
+		[]string{"Chance, Elliot (b. 16 May 1889, d. 2000) was 111 years old at the time of their death."},
 	},
 	"TooOldMale": {
 		func(doc *gedcom.Document) {
 			elliot := individual(doc, "P1", "Elliot /Chance/", "16 May 1889", "2000")
 			elliot.SetSex(gedcom.SexMale)
 		},
-		[]string{"Elliot Chance (b. 16 May 1889, d. 2000) was 111 years old at the time of his death."},
+		[]string{"Chance, Elliot (b. 16 May 1889, d. 2000) was 111 years old at the time of his death."},
 	},
 	"NotTooOldWithoutDeath": {
 		func(doc *gedcom.Document) {
@@ -1881,7 +1881,7 @@ var individualWarningTests = map[string]struct {
 			elliot.AddNode(gedcom.NewSexNode(gedcom.SexMale))
 			elliot.AddNode(gedcom.NewSexNode(gedcom.SexFemale))
 		},
-		[]string{"Jane Chance (b. 12 Sep 1913, d. 7 Feb 2001) has multiple sexes; Male and Female."},
+		[]string{"Chance, Jane (b. 12 Sep 1913, d. 7 Feb 2001) has multiple sexes; Male and Female."},
 	},
 	"MultipleSameSexes": {
 		func(doc *gedcom.Document) {
@@ -1890,7 +1890,7 @@ var individualWarningTests = map[string]struct {
 			elliot.AddNode(gedcom.NewSexNode(gedcom.SexFemale))
 			elliot.AddNode(gedcom.NewSexNode(gedcom.SexMale))
 		},
-		[]string{"Jane Chance (b. 12 Sep 1913, d. 7 Feb 2001) has multiple sexes; Male, Female and Male."},
+		[]string{"Chance, Jane (b. 12 Sep 1913, d. 7 Feb 2001) has multiple sexes; Male, Female and Male."},
 	},
 	"BurialYearSameAsExactDeath": {
 		func(doc *gedcom.Document) {

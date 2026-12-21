@@ -128,7 +128,10 @@ func (node *NameNode) Title() string {
 // String returns all name components in a format that makes it easy to make
 // side-by-side comparisons. It specifically uses NameFormatIndex.
 func (node *NameNode) String() string {
-	return node.Format(NameFormatIndex)
+	// NameFormatIndex always contains the comma, so a name missing either side
+	// of it would render as ",", ", Given" or "Surname,". An empty result also
+	// lets IndividualNode.String fall back to "(no name)".
+	return strings.Trim(node.Format(NameFormatIndex), ", ")
 }
 
 func (node *NameNode) Type() NameType {

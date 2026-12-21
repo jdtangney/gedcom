@@ -1,14 +1,6 @@
 github.com/jdtangney/gedcom
 ==============================
 
-[![Build Status](https://travis-ci.org/jdtangney/gedcom.svg?branch=master)](https://travis-ci.org/jdtangney/gedcom)
-[![codecov](https://codecov.io/gh/jdtangney/gedcom/branch/master/graph/badge.svg)](https://codecov.io/gh/jdtangney/gedcom)
-![GitHub release](https://img.shields.io/github/release/jdtangney/gedcom.svg)
-[![Join the chat at https://gitter.im/gedcom-app/community](https://badges.gitter.im/gedcom-app/community.svg)](https://gitter.im/gedcom-app/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Maintainability](https://api.codeclimate.com/v1/badges/1a31841a6c25ca0e5c24/maintainability)](https://codeclimate.com/github/jdtangney/gedcom/maintainability)
-
----
-
 `github.com/jdtangney/gedcom` is an advanced Go-style library and set of
 command-line tools for dealing with
 [GEDCOM files](https://en.wikipedia.org/wiki/GEDCOM).

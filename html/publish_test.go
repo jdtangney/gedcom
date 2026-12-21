@@ -29,7 +29,7 @@ var publisherTests = map[string]struct {
 		},
 		files: []string{
 			"individuals-c.html",
-			"elliot-chance.html",
+			"chance-elliot.html",
 			"places.html",
 			"families.html",
 			"surnames.html",

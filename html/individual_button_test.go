@@ -14,5 +14,5 @@ func TestIndividualButton_WriteHTMLTo(t *testing.T) {
 	c := testComponent(t, "IndividualButton")
 
 	c(html.NewIndividualButton(doc, elliot, html.LivingVisibilityPlaceholder, nil)).
-		Returns("<button class=\"btn btn-outline-info btn-block\" onclick=\"location.href='elliot-chance.html'\" type=\"button\"><strong>Elliot Chance</strong><br/><em>b.</em> 4 Jan 1843&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1907&nbsp;</button>")
+		Returns("<button class=\"btn btn-outline-info btn-block\" onclick=\"location.href='chance-elliot.html'\" type=\"button\"><strong>Chance, Elliot</strong><br/><em>b.</em> 4 Jan 1843&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1907&nbsp;</button>")
 }

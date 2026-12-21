@@ -46,16 +46,16 @@ func TestEngine_Start(t *testing.T) {
 	engine, err = parser.ParseString(".Individuals | .Name | .String")
 	if assert.NoError(t, err) {
 		Start(engine, documents).Returns([]string{
-			"Elliot Chance",
-			"Dina Wyche",
+			"Chance, Elliot",
+			"Wyche, Dina",
 		}, nil)
 	}
 
 	engine, err = parser.ParseString("Names are .Individuals | .Name; Names | .String")
 	if assert.NoError(t, err) {
 		Start(engine, documents).Returns([]string{
-			"Elliot Chance",
-			"Dina Wyche",
+			"Chance, Elliot",
+			"Wyche, Dina",
 		}, nil)
 	}
 
@@ -145,11 +145,11 @@ func TestEngine_Start(t *testing.T) {
 	if assert.NoError(t, err) {
 		Start(engine, documents).Returns([]map[string]interface{}{
 			{
-				"name": "Elliot Chance",
+				"name": "Chance, Elliot",
 				"age":  gedcom.Age{},
 			},
 			{
-				"name": "Dina Wyche",
+				"name": "Wyche, Dina",
 				"age":  gedcom.Age{},
 			},
 		}, nil)
@@ -158,20 +158,20 @@ func TestEngine_Start(t *testing.T) {
 	engine, err = parser.ParseString("Combine(.Individuals, .Individuals) | { name: .Name | .String }")
 	if assert.NoError(t, err) {
 		Start(engine, documents).Returns([]map[string]interface{}{
-			{"name": "Elliot Chance"},
-			{"name": "Dina Wyche"},
-			{"name": "Elliot Chance"},
-			{"name": "Dina Wyche"},
+			{"name": "Chance, Elliot"},
+			{"name": "Wyche, Dina"},
+			{"name": "Chance, Elliot"},
+			{"name": "Wyche, Dina"},
 		}, nil)
 	}
 
 	engine, err = parser.ParseString("Combine(Document1 | .Individuals, Document2 | .Individuals) | { name: .Name | .String }")
 	if assert.NoError(t, err) {
 		Start(engine, []*gedcom.Document{document, document}).Returns([]map[string]interface{}{
-			{"name": "Elliot Chance"},
-			{"name": "Dina Wyche"},
-			{"name": "Elliot Chance"},
-			{"name": "Dina Wyche"},
+			{"name": "Chance, Elliot"},
+			{"name": "Wyche, Dina"},
+			{"name": "Chance, Elliot"},
+			{"name": "Wyche, Dina"},
 		}, nil)
 	}
 }

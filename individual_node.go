@@ -479,7 +479,10 @@ func (node *IndividualNode) Similarity(other *IndividualNode, options Similarity
 
 	for _, name1 := range node.Names() {
 		for _, name2 := range other.Names() {
-			similarity := StringSimilarity(name1.String(), name2.String(),
+			// A fixed format, not String(), so that changing how names are
+			// displayed can't change match scores.
+			similarity := StringSimilarity(
+				name1.Format(NameFormatWritten), name2.Format(NameFormatWritten),
 				options.JaroBoostThreshold, options.JaroPrefixSize)
 
 			if similarity > nameSimilarity {

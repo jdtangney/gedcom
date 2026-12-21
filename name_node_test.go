@@ -95,7 +95,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "",
-		str:           "First Last",
+		str:           "Last, First",
 		gedcomName:    "First /Last/",
 	},
 	{
@@ -106,7 +106,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "",
-		str:           "First Middle Last",
+		str:           "Last, First Middle",
 		gedcomName:    "First Middle /Last/",
 	},
 	{
@@ -117,7 +117,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "Suffix",
-		str:           "First Last Suffix",
+		str:           "Last, First Suffix",
 		gedcomName:    "First /Last/ Suffix",
 	},
 	{
@@ -128,7 +128,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "Suffix",
-		str:           "Last Suffix",
+		str:           "Last, Suffix",
 		gedcomName:    "/Last/ Suffix",
 	},
 	{
@@ -144,7 +144,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "II",
-		str:           "Other Name Last II",
+		str:           "Last, Other Name II",
 		gedcomName:    "Other Name /Last/ II",
 	},
 	{
@@ -160,7 +160,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Other name",
 		suffix:        "II",
-		str:           "First Other name II",
+		str:           "Other name, First II",
 		gedcomName:    "First /Other name/ II",
 	},
 	{
@@ -174,7 +174,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "Esq.",
-		str:           "Mr First Last Esq.",
+		str:           "Last, Mr First Esq.",
 		gedcomName:    "Mr First /Last/ Esq.",
 	},
 	{
@@ -192,7 +192,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "Esq.",
-		str:           "Sir First Last Esq.",
+		str:           "Last, Sir First Esq.",
 		gedcomName:    "Sir First /Last/ Esq.",
 	},
 	{
@@ -206,7 +206,7 @@ var nameTests = []struct {
 		surnamePrefix: "Foo",
 		surname:       "Last",
 		suffix:        "Esq.",
-		str:           "First Foo Last Esq.",
+		str:           "Foo Last, First Esq.",
 		gedcomName:    "First Foo /Last/ Esq.",
 	},
 	{
@@ -220,7 +220,7 @@ var nameTests = []struct {
 		surnamePrefix: "",
 		surname:       "Last",
 		suffix:        "Esq.",
-		str:           "Grand Duke First Last Esq.",
+		str:           "Last, Grand Duke First Esq.",
 		gedcomName:    "Grand Duke First /Last/ Esq.",
 	},
 }

@@ -54,10 +54,10 @@ func TestDiffPage_WriteHTMLTo(t *testing.T) {
 	assert.Contains(t, s, "<html>")
 	assert.Contains(t, s, "<title>Comparison</title>")
 	assert.Contains(t, s,
-		"Jane Doe (<em>b.</em> 3 Mar 1803&nbsp;&nbsp;&nbsp;<em>d.</em> 14 Jun 1877)")
+		"Doe, Jane (<em>b.</em> 3 Mar 1803&nbsp;&nbsp;&nbsp;<em>d.</em> 14 Jun 1877)")
 	assert.Contains(t, s,
-		"Elliot Chance (<em>b.</em> 4 Jan 1843&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1907)")
+		"Chance, Elliot (<em>b.</em> 4 Jan 1843&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1907)")
 	assert.Contains(t, s,
-		"John Smith (<em>b.</em> 4 Jan 1803&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1877)")
+		"Smith, John (<em>b.</em> 4 Jan 1803&nbsp;&nbsp;&nbsp;<em>d.</em> 17 Mar 1877)")
 	assert.Contains(t, s, "</html>")
 }
